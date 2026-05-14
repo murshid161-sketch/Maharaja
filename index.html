@@ -1,0 +1,1738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>The Maharaja's Decree · Akhila &amp; Jevins · 22 August 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Cinzel:wght@400;500;600;700;800;900&family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* Maharaja palette — saffron, peacock teal, aubergine, magenta, imperial gold */
+    --saffron:#d96d22;
+    --saffron-deep:#a8501a;
+    --saffron-bright:#e88a3b;
+    --peacock:#0c5765;
+    --peacock-deep:#063a45;
+    --peacock-warm:#157084;
+    --aubergine:#3a1240;
+    --aubergine-deep:#240826;
+    --magenta:#a8266d;
+    --magenta-bright:#c9398a;
+    --vermillion:#a31818;
+    --vermillion-deep:#6e1010;
+    --gold:#d4a017;
+    --gold-bright:#e8b945;
+    --gold-deep:#a17a10;
+    --gold-pale:#f3d986;
+    --ivory:#fbeed0;
+    --ivory-warm:#f3dfaa;
+    --cream:#f8e9c4;
+    --ink:#240b08;
+    --ink-soft:#4a2218;
+    --muted-light:#7a5a45;
+    --muted-dark:rgba(251,238,208,.62);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+  html,body{width:100%;overflow-x:hidden}
+  body{
+    background:var(--aubergine-deep);
+    color:var(--ivory);
+    font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.55;font-weight:500;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+
+  /* ─────────────────── primitives ─────────────────── */
+  .amp{font-family:'Playfair Display',serif;font-style:italic;font-weight:500}
+  .kicker{
+    font-family:'Cinzel',serif;text-transform:uppercase;letter-spacing:.42em;font-size:10px;
+    font-weight:600;
+  }
+
+  /* ─────────────────── reusable JAALI pattern ─────────────────── */
+  .jaali-bg{
+    position:absolute;inset:0;pointer-events:none;opacity:.08;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100' viewBox='0 0 100 100'><g fill='none' stroke='%23e8b945' stroke-width='.7'><path d='M50 4 L96 50 L50 96 L4 50 Z'/><path d='M50 18 L82 50 L50 82 L18 50 Z'/><path d='M50 32 L68 50 L50 68 L32 50 Z'/><circle cx='50' cy='50' r='6'/><path d='M0 50 H100 M50 0 V100'/></g></svg>");
+    background-size:60px 60px;
+  }
+  .paisley-band{
+    height:34px;display:flex;align-items:center;justify-content:center;gap:0;
+    color:var(--gold);
+  }
+  .paisley-band svg{height:24px;flex-shrink:0}
+  .paisley-band .ln{flex:1;height:1px;background:currentColor;opacity:.5;max-width:80px}
+
+  .arch-frame{
+    position:relative;padding:50px 28px 40px;
+  }
+
+  /* ─────────────────── 01 HERO — THE THRONE ROOM ─────────────────── */
+  .throne{
+    position:relative;
+    background:
+      radial-gradient(ellipse at 50% 60%, rgba(232,185,69,.28) 0%, transparent 55%),
+      radial-gradient(ellipse at 0% 100%, rgba(168,38,109,.22) 0%, transparent 50%),
+      radial-gradient(ellipse at 100% 0%, rgba(217,109,34,.18) 0%, transparent 50%),
+      linear-gradient(180deg, var(--aubergine) 0%, var(--aubergine-deep) 100%);
+    overflow:hidden;
+    padding:36px 20px 60px;
+    text-align:center;
+  }
+  .throne::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.10;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><g fill='none' stroke='%23e8b945' stroke-width='.5'><path d='M40 6 L74 40 L40 74 L6 40 Z'/><path d='M40 14 L66 40 L40 66 L14 40 Z'/><circle cx='40' cy='40' r='4'/></g></svg>");
+    background-size:50px 50px;
+  }
+
+  /* radiating sun rays behind names */
+  .throne .sunburst{
+    position:absolute;top:50%;left:50%;width:min(700px,140%);height:min(700px,140%);
+    transform:translate(-50%,-50%);opacity:.35;pointer-events:none;
+  }
+
+  .throne .top-row{
+    position:relative;z-index:2;
+    display:flex;justify-content:space-between;align-items:center;gap:14px;
+    padding:6px 8px 18px;
+    border-bottom:1px solid var(--gold);
+    margin-bottom:30px;
+  }
+  .throne .top-row > div{
+    flex:1;text-align:center;font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.4em;
+    color:var(--gold-pale);text-transform:uppercase;
+  }
+  .throne .top-row > div:first-child{text-align:left}
+  .throne .top-row > div:last-child{text-align:right}
+  .throne .top-row .em{color:var(--gold-bright);font-weight:600}
+
+  /* PEACOCK */
+  .throne .peacock-wrap{
+    position:relative;z-index:2;width:min(180px,40vw);margin:0 auto 16px;
+  }
+
+  .throne .crown-band{
+    position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:12px;
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.46em;color:var(--gold);
+    margin-bottom:18px;font-weight:600;text-transform:uppercase;
+  }
+  .throne .crown-band .gem{
+    width:6px;height:6px;background:var(--gold);transform:rotate(45deg);
+  }
+
+  /* MUGHAL ARCH frame around names */
+  .throne .arch-stage{
+    position:relative;z-index:2;
+    max-width:560px;margin:0 auto;padding:36px 20px 28px;
+  }
+  .throne .arch-stage svg.arch{
+    position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
+  }
+
+  .throne h1{
+    position:relative;z-index:2;
+    font-family:'Italiana',serif;
+    font-size:clamp(64px,15vw,138px);
+    line-height:.84;color:var(--ivory);
+    text-shadow:0 2px 0 rgba(36,8,38,.5),0 0 60px rgba(232,185,69,.15);
+    letter-spacing:.005em;
+  }
+  .throne h1 .amp{
+    display:block;color:var(--gold-bright);font-size:.42em;margin:6px 0;
+    text-shadow:0 0 40px rgba(232,185,69,.6);
+  }
+
+  .throne .declare{
+    position:relative;z-index:2;
+    margin:24px auto 0;max-width:32ch;
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:var(--gold-pale);
+    line-height:1.5;
+  }
+
+  /* ROYAL DATE BAR — cusped arch motif */
+  .throne .royal-date{
+    position:relative;z-index:2;
+    margin:36px auto 0;display:inline-flex;flex-direction:column;align-items:center;
+    padding:14px 30px 12px;
+    background:rgba(0,0,0,.32);
+    border:1px solid var(--gold);
+    border-radius:0;
+    box-shadow:0 8px 32px rgba(36,8,38,.6);
+  }
+  .throne .royal-date::before,.throne .royal-date::after{
+    content:"";position:absolute;top:-1px;width:18px;height:18px;
+    border-top:1px solid var(--gold);border-right:1px solid var(--gold);
+    background:var(--aubergine-deep);
+  }
+  .throne .royal-date::before{left:-1px;transform:rotate(-135deg);border-top-right-radius:18px}
+  .throne .royal-date::after{right:-1px;transform:rotate(135deg);border-top-right-radius:18px}
+  .throne .royal-date .day-of-week{
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.46em;color:var(--gold-bright);
+    text-transform:uppercase;font-weight:600;margin-bottom:8px;
+  }
+  .throne .royal-date .grid{
+    display:flex;align-items:center;gap:14px;
+  }
+  .throne .royal-date .val{
+    font-family:'Italiana',serif;font-size:42px;color:var(--ivory);line-height:1;
+  }
+  .throne .royal-date .val.large{font-size:54px;color:var(--gold-bright)}
+  .throne .royal-date .lbl{
+    font-family:'Cinzel',serif;font-size:7.5px;letter-spacing:.38em;color:var(--gold-pale);
+    margin-top:4px;display:block;text-align:center;font-weight:600;
+  }
+  .throne .royal-date .sep{
+    width:1px;height:38px;background:var(--gold);opacity:.55;
+  }
+
+  .throne .city-line{
+    position:relative;z-index:2;
+    margin-top:22px;font-family:'Cinzel',serif;font-size:9.5px;letter-spacing:.46em;
+    color:var(--gold);font-weight:600;text-transform:uppercase;
+  }
+  .throne .city-line span{margin:0 6px}
+  .throne .city-line span.diamond{color:var(--gold-bright)}
+
+  .throne .scroll-cue{
+    position:relative;z-index:2;margin:42px auto 0;
+    font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.42em;color:var(--gold);opacity:.7;
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .throne .scroll-cue .arrow{font-size:14px;color:var(--gold-bright);animation:bob 2.2s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+  /* ─────────────────── 02 FIRMAN — the decree on ivory ─────────────────── */
+  .firman{
+    position:relative;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(217,109,34,.18) 0%, transparent 55%),
+      radial-gradient(ellipse at 100% 100%, rgba(168,38,109,.10) 0%, transparent 50%),
+      var(--ivory);
+    color:var(--ink);
+    padding:80px 28px 70px;
+    text-align:center;
+    overflow:hidden;
+  }
+  .firman::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .4 0 0 0 0 .2 0 0 0 0 .05 0 0 0 .85 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+    background-size:200px 200px;
+  }
+  /* ornate full-page border */
+  .firman .border-deco{
+    position:absolute;inset:18px;border:2px solid var(--saffron-deep);
+    pointer-events:none;
+  }
+  .firman .border-deco::before{
+    content:"";position:absolute;inset:6px;border:1px solid var(--saffron);opacity:.6;
+  }
+  .firman .border-deco::after{
+    content:"";position:absolute;inset:11px;border:1px dashed var(--gold-deep);opacity:.5;
+  }
+  /* corner ornaments — paisley */
+  .firman .corner{
+    position:absolute;width:64px;height:64px;color:var(--saffron-deep);z-index:2;
+  }
+  .firman .corner.tl{top:24px;left:24px}
+  .firman .corner.tr{top:24px;right:24px;transform:scaleX(-1)}
+  .firman .corner.bl{bottom:24px;left:24px;transform:scaleY(-1)}
+  .firman .corner.br{bottom:24px;right:24px;transform:scale(-1,-1)}
+
+  .firman .kicker{color:var(--saffron-deep);position:relative;z-index:1}
+  .firman h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(48px,11vw,84px);line-height:.92;
+    color:var(--vermillion);margin:18px 0 8px;
+  }
+  .firman h2 em{
+    font-family:'Playfair Display',serif;font-style:italic;color:var(--saffron-deep);font-weight:500;
+  }
+  .firman .paisley-band{color:var(--gold-deep);margin:14px auto 26px;max-width:340px;position:relative;z-index:1}
+
+  .decree{
+    position:relative;z-index:1;
+    max-width:54ch;margin:0 auto;text-align:left;
+    font-family:'Cormorant Garamond',serif;font-size:18.5px;line-height:1.75;color:var(--ink);
+  }
+  .decree p{margin-bottom:14px;text-align:justify;hyphens:auto}
+  .decree p:first-child::first-letter{
+    font-family:'Italiana',serif;font-size:78px;line-height:.78;
+    float:left;padding:8px 12px 0 0;color:var(--saffron-deep);
+  }
+  .decree b{color:var(--vermillion);font-weight:600}
+  .decree .signed{
+    text-align:right;margin-top:24px;
+    font-family:'Italiana',serif;font-size:34px;color:var(--saffron-deep);line-height:1.1;
+  }
+  .decree .signed em{color:var(--gold-deep)}
+  .decree .signed span{
+    display:block;font-family:'Cinzel',serif;font-size:9px;letter-spacing:.42em;
+    color:var(--vermillion);margin-top:8px;text-transform:uppercase;font-weight:600;
+  }
+
+  /* MEDALLION SEAL */
+  .medallion{
+    position:relative;z-index:2;margin:36px auto 0;width:128px;height:128px;
+  }
+  .medallion svg{width:100%;height:100%}
+  .medallion .center-text{
+    position:absolute;inset:0;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;
+    font-family:'Italiana',serif;color:var(--gold-bright);
+  }
+  .medallion .center-text .mono{font-size:34px;line-height:1}
+  .medallion .center-text .mono em{font-family:'Playfair Display',serif;font-style:italic;font-size:.55em;color:var(--gold-pale)}
+  .medallion .center-text .yr{font-family:'Cinzel',serif;font-size:7px;letter-spacing:.42em;color:var(--gold-pale);margin-top:4px}
+
+  /* ─────────────────── 03 TWO HOUSES — saffron + peacock dueling panels ─────────────────── */
+  .houses{display:grid;grid-template-columns:1fr;position:relative}
+  @media(min-width:760px){.houses{grid-template-columns:1fr 1fr}}
+
+  .house-card{
+    position:relative;overflow:hidden;padding:62px 26px 56px;text-align:center;
+  }
+  @media(min-width:760px){.house-card{padding:80px 36px 70px}}
+  .house-card .jaali-bg{opacity:.10}
+
+  .house-bride{background:linear-gradient(180deg, var(--saffron) 0%, var(--saffron-deep) 100%);color:var(--ivory)}
+  .house-groom{background:linear-gradient(180deg, var(--peacock-warm) 0%, var(--peacock-deep) 100%);color:var(--ivory)}
+
+  /* MUGHAL ARCH (cusped) housing the family info */
+  .house-card .arch-frame-wrap{
+    position:relative;z-index:1;max-width:380px;margin:0 auto;
+    padding:48px 18px 32px;
+  }
+  .house-card .arch-svg{
+    position:absolute;inset:0;width:100%;height:100%;pointer-events:none;
+  }
+  .house-card .arch-svg path{
+    fill:rgba(0,0,0,.16);stroke:var(--gold-bright);stroke-width:1.5;
+  }
+  .house-card .arch-svg .inner{
+    fill:none;stroke:var(--gold-bright);stroke-width:.6;opacity:.55;
+  }
+
+  .house-card .crest{
+    position:relative;z-index:1;width:60px;height:60px;margin:0 auto 12px;
+    border:1px solid var(--gold-bright);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Italiana',serif;font-size:28px;color:var(--gold-bright);
+    background:rgba(0,0,0,.2);
+  }
+  .house-card .crest::after{
+    content:"";position:absolute;inset:4px;border:1px dashed var(--gold-bright);opacity:.5;border-radius:50%;
+  }
+  .house-card .label{
+    position:relative;z-index:1;
+    font-family:'Cinzel',serif;font-size:10px;letter-spacing:.5em;color:var(--gold-bright);
+    text-transform:uppercase;margin-bottom:8px;font-weight:600;
+  }
+  .house-card h3{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(30px,6vw,42px);line-height:1.05;color:var(--ivory);
+    margin-bottom:6px;
+  }
+  .house-card .city{
+    position:relative;z-index:1;
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.4em;color:var(--gold-pale);
+    margin-bottom:22px;
+  }
+  .house-card .city::before,.house-card .city::after{content:"❖";margin:0 8px;color:var(--gold-bright);font-size:8px}
+
+  .house-card dl{
+    position:relative;z-index:1;text-align:left;max-width:320px;margin:0 auto;
+  }
+  .house-card dl > div{
+    padding:11px 4px;border-top:1px solid rgba(232,185,69,.32);
+  }
+  .house-card dl > div:last-child{border-bottom:1px solid rgba(232,185,69,.32)}
+  .house-card dl dt{
+    font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.34em;color:var(--gold-bright);
+    margin-bottom:5px;text-transform:uppercase;font-weight:600;
+  }
+  .house-card dl dd{
+    font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--ivory);line-height:1.5;font-style:italic;
+  }
+  .house-card dl dd .young{
+    font-family:'Cinzel',serif;font-size:7px;letter-spacing:.28em;color:var(--gold-pale);
+    margin-left:6px;opacity:.7;font-style:normal;
+  }
+
+  /* ─────────────────── 04 SCRIPTURE pillar ─────────────────── */
+  .pillar{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg, var(--vermillion-deep) 0%, var(--vermillion) 50%, var(--vermillion-deep) 100%);
+    color:var(--ivory);
+    padding:74px 24px 70px;text-align:center;
+  }
+  .pillar::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.10;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g fill='none' stroke='%23e8b945' stroke-width='.5'><circle cx='60' cy='60' r='50'/><circle cx='60' cy='60' r='38'/><circle cx='60' cy='60' r='26'/><path d='M60 10 L60 110 M10 60 L110 60 M25 25 L95 95 M95 25 L25 95'/></g></svg>");
+    background-size:100px 100px;
+  }
+  .pillar .lotus-deco{margin:0 auto 18px;width:60px;color:var(--gold-bright);position:relative;z-index:1}
+  .pillar blockquote{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(22px,4.6vw,30px);line-height:1.4;color:var(--ivory);
+    max-width:32ch;margin:0 auto;font-style:normal;
+  }
+  .pillar blockquote::before,.pillar blockquote::after{
+    font-family:'Cinzel Decorative',serif;color:var(--gold-bright);font-size:46px;line-height:0;display:block;opacity:.7;
+  }
+  .pillar blockquote::before{content:"❝";margin:0 auto 18px}
+  .pillar blockquote::after{content:"❞";margin:14px auto 0}
+  .pillar .ref{
+    position:relative;z-index:1;
+    margin-top:24px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:.46em;
+    color:var(--gold-bright);font-weight:600;
+  }
+
+  /* ─────────────────── 05 PROGRAMME — banquet hall ─────────────────── */
+  .durbar{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg, var(--ivory) 0%, var(--cream) 100%);
+    color:var(--ink);
+    padding:78px 28px 70px;text-align:center;
+  }
+  .durbar::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .18 0 0 0 0 .05 0 0 0 .9 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+    background-size:200px 200px;
+  }
+  .durbar .kicker{color:var(--saffron-deep);position:relative;z-index:1}
+  .durbar h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(46px,10vw,76px);line-height:.92;color:var(--vermillion);margin:16px 0 8px;
+  }
+  .durbar h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--saffron-deep);font-weight:500}
+  .durbar .deck{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted-light);
+    max-width:42ch;margin:6px auto 36px;font-size:17px;line-height:1.55;
+  }
+
+  .durbar .events{
+    position:relative;z-index:1;max-width:620px;margin:0 auto;
+  }
+
+  /* Each event card has a cusped-arch top (Mughal) */
+  .durbar-event{
+    margin-bottom:28px;background:var(--cream);
+    border:1.5px solid var(--saffron);position:relative;
+    padding:0 0 22px;
+    box-shadow:0 8px 24px rgba(36,8,38,.08);
+  }
+  .durbar-event:last-child{margin-bottom:0}
+  .durbar-event .arch-cap{
+    background:linear-gradient(180deg, var(--vermillion) 0%, var(--vermillion-deep) 100%);
+    color:var(--gold-bright);
+    padding:20px 24px 28px;text-align:center;position:relative;
+    margin:0;
+  }
+  .durbar-event .arch-cap::after{
+    /* a small triangular notch for cusped vibe */
+    content:"";position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);
+    width:24px;height:24px;background:var(--vermillion-deep);
+    clip-path:polygon(50% 0, 100% 100%, 0 100%);
+  }
+  .durbar-event .roman{
+    font-family:'Italiana',serif;font-size:36px;color:var(--gold-bright);line-height:1;letter-spacing:.06em;
+    text-shadow:0 1px 0 rgba(0,0,0,.3);
+  }
+  .durbar-event h3{
+    font-family:'Italiana',serif;font-size:clamp(28px,5.5vw,36px);line-height:1.05;color:var(--ivory);margin:6px 0 4px;
+  }
+  .durbar-event .tag{
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-pale);font-size:15px;
+  }
+  .durbar-event .body{
+    padding:24px 20px 4px;
+  }
+  .durbar-event .meta{
+    display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:18px;
+  }
+  @media(min-width:520px){.durbar-event .meta{grid-template-columns:1fr 1fr}}
+  .durbar-event .meta > div{text-align:center;padding:8px 4px}
+  .durbar-event .meta .lbl{
+    font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.36em;color:var(--saffron-deep);
+    margin-bottom:6px;text-transform:uppercase;font-weight:600;
+  }
+  .durbar-event .meta .val{
+    font-family:'Italiana',serif;font-size:20px;color:var(--vermillion);line-height:1.2;
+  }
+  .durbar-event .meta .sub{
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted-light);font-size:14.5px;margin-top:3px;line-height:1.4;
+  }
+  .durbar-event .actions{
+    display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:0 16px;
+  }
+  .raja-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:11px 22px;background:var(--vermillion);color:var(--gold-bright);
+    font-family:'Cinzel',serif;font-size:9.5px;letter-spacing:.36em;text-transform:uppercase;
+    font-weight:600;cursor:pointer;border:none;transition:all .25s;
+    border:1px solid var(--vermillion);
+  }
+  .raja-btn:hover{background:var(--vermillion-deep)}
+  .raja-btn.outline{background:transparent;color:var(--vermillion);border:1px solid var(--vermillion)}
+  .raja-btn.outline:hover{background:var(--vermillion);color:var(--gold-bright)}
+  .raja-btn svg{width:11px;height:11px}
+
+  .res-note{
+    margin:30px auto 0;max-width:620px;
+    padding:18px 22px;
+    background:linear-gradient(180deg, var(--ivory-warm) 0%, var(--cream) 100%);
+    border:1px solid var(--saffron-deep);
+    display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center;text-align:left;
+    position:relative;z-index:1;
+  }
+  .res-note .ic{
+    width:46px;height:46px;border:1.5px solid var(--saffron-deep);border-radius:50%;
+    display:flex;align-items:center;justify-content:center;font-family:'Italiana',serif;font-size:22px;color:var(--saffron-deep);flex-shrink:0;
+    background:var(--ivory);
+  }
+  .res-note .lbl{
+    font-family:'Cinzel',serif;font-size:8.5px;letter-spacing:.34em;color:var(--saffron-deep);
+    text-transform:uppercase;font-weight:600;
+  }
+  .res-note .body{
+    font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--ink);font-style:italic;
+    line-height:1.4;margin-top:3px;
+  }
+  .res-note .link{
+    display:inline-block;margin-top:4px;font-family:'Cinzel',serif;font-size:8px;
+    letter-spacing:.34em;color:var(--vermillion);border-bottom:1px solid var(--vermillion);
+    padding-bottom:1px;font-weight:600;
+  }
+
+  /* ─────────────────── 06 CHRONICLE — peacock window ─────────────────── */
+  .chronicle{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg, var(--peacock-deep) 0%, var(--peacock) 50%, var(--peacock-deep) 100%);
+    color:var(--ivory);
+    padding:78px 28px 70px;text-align:center;
+  }
+  .chronicle::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><g fill='none' stroke='%23e8b945' stroke-width='.5'><circle cx='60' cy='30' r='14'/><circle cx='60' cy='30' r='8'/><circle cx='60' cy='30' r='3' fill='%23e8b945'/><ellipse cx='60' cy='80' rx='40' ry='28'/></g></svg>");
+    background-size:100px 100px;
+  }
+  .chronicle .kicker{color:var(--gold-bright);position:relative;z-index:1}
+  .chronicle h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(46px,10vw,76px);line-height:.92;color:var(--ivory);margin:16px 0 8px;
+  }
+  .chronicle h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-bright);font-weight:500}
+  .chronicle .deck{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-pale);
+    max-width:42ch;margin:6px auto 40px;font-size:17px;line-height:1.55;
+  }
+
+  .timeline{
+    position:relative;z-index:1;max-width:600px;margin:0 auto;text-align:left;
+  }
+  .chapter{
+    position:relative;
+    background:rgba(0,0,0,.18);
+    border:1px solid var(--gold);
+    margin-bottom:18px;padding:22px 22px 18px;
+  }
+  .chapter::before,.chapter::after{
+    content:"";position:absolute;width:14px;height:14px;border:1px solid var(--gold);
+  }
+  .chapter::before{top:-7px;left:-7px;border-right:none;border-bottom:none;background:var(--peacock)}
+  .chapter::after{bottom:-7px;right:-7px;border-left:none;border-top:none;background:var(--peacock)}
+  .chapter .row{
+    display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px;
+  }
+  .chapter .yr{
+    font-family:'Italiana',serif;font-size:30px;color:var(--gold-bright);line-height:1;
+  }
+  .chapter .where{
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.32em;color:var(--gold-pale);
+    text-transform:uppercase;font-weight:600;
+  }
+  .chapter h4{
+    font-family:'Italiana',serif;font-size:22px;color:var(--ivory);line-height:1.15;margin-bottom:6px;
+  }
+  .chapter p{
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-pale);
+    font-size:16.5px;line-height:1.55;
+  }
+
+  /* ─────────────────── 07 COURT — wedding party as medallions ─────────────────── */
+  .durbar-hall{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg, var(--aubergine-deep) 0%, var(--aubergine) 50%, var(--aubergine-deep) 100%);
+    color:var(--ivory);
+    padding:78px 28px 70px;text-align:center;
+  }
+  .durbar-hall::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.07;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='100'><g fill='none' stroke='%23e8b945' stroke-width='.5'><path d='M50 4 L96 50 L50 96 L4 50 Z'/><path d='M50 18 L82 50 L50 82 L18 50 Z'/></g></svg>");
+    background-size:60px 60px;
+  }
+  .durbar-hall .kicker{color:var(--gold-bright);position:relative;z-index:1}
+  .durbar-hall h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(46px,10vw,76px);line-height:.92;color:var(--ivory);margin:16px 0 8px;
+  }
+  .durbar-hall h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-bright);font-weight:500}
+  .durbar-hall .deck{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-pale);
+    max-width:42ch;margin:6px auto 36px;font-size:17px;line-height:1.55;
+  }
+  .party-group{position:relative;z-index:1;max-width:760px;margin:0 auto 38px}
+  .party-group:last-child{margin-bottom:0}
+
+  .party-banner{
+    display:inline-flex;align-items:center;gap:14px;
+    padding:12px 28px;margin-bottom:20px;
+    background:linear-gradient(90deg, var(--saffron-deep) 0%, var(--saffron) 50%, var(--saffron-deep) 100%);
+    color:var(--ivory);font-family:'Cinzel',serif;font-size:11px;letter-spacing:.5em;
+    text-transform:uppercase;font-weight:700;position:relative;
+  }
+  .party-banner::before,.party-banner::after{
+    content:"";position:absolute;top:50%;width:0;height:0;
+    border-top:22px solid transparent;border-bottom:22px solid transparent;
+    transform:translateY(-50%);
+  }
+  .party-banner::before{left:-14px;border-right:14px solid var(--saffron-deep)}
+  .party-banner::after{right:-14px;border-left:14px solid var(--saffron-deep)}
+  .party-banner .gem{width:7px;height:7px;background:var(--gold-bright);transform:rotate(45deg)}
+
+  /* ─── CAROUSEL — wedding party cards ─── */
+  .court-carousel{
+    position:relative;margin:0 -28px;
+  }
+  @media(min-width:760px){.court-carousel{margin:0 -36px}}
+  .court-track{
+    display:flex;gap:14px;
+    padding:6px 28px 18px;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;
+    scroll-snap-type:x mandatory;
+    scrollbar-width:none;
+    cursor:grab;user-select:none;
+  }
+  .court-track.dragging{cursor:grabbing}
+  .court-track::-webkit-scrollbar{display:none}
+  @media(min-width:760px){.court-track{padding:6px 36px 18px;gap:18px}}
+
+  .court-card{
+    flex-shrink:0;width:158px;
+    scroll-snap-align:center;
+    background:linear-gradient(180deg, rgba(217,109,34,.16) 0%, rgba(0,0,0,.28) 100%);
+    border:1px solid var(--gold);
+    padding:22px 14px 18px;text-align:center;
+    position:relative;transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  .court-card::before,.court-card::after{
+    content:"";position:absolute;width:8px;height:8px;background:var(--gold-bright);transform:rotate(45deg);
+  }
+  .court-card::before{top:-4px;left:-4px}
+  .court-card::after{bottom:-4px;right:-4px}
+  .court-card:hover{
+    transform:translateY(-4px);
+    border-color:var(--gold-bright);
+    box-shadow:0 14px 32px rgba(36,8,38,.5);
+  }
+  /* alternating accent for bridesmaids vs groomsmen done via group class */
+  .court-group.gm-group .court-card{
+    background:linear-gradient(180deg, rgba(21,112,132,.22) 0%, rgba(0,0,0,.28) 100%);
+  }
+  .court-group.fg-group .court-card{
+    background:linear-gradient(180deg, rgba(168,38,109,.18) 0%, rgba(0,0,0,.28) 100%);
+  }
+
+  .medal{
+    width:78px;height:78px;border-radius:50%;margin:0 auto 14px;
+    display:flex;align-items:center;justify-content:center;
+    font-family:'Italiana',serif;font-size:34px;color:var(--gold-bright);
+    background:radial-gradient(circle at 30% 30%, var(--saffron-bright) 0%, var(--saffron-deep) 70%, var(--vermillion-deep) 100%);
+    border:1.5px solid var(--gold-bright);
+    box-shadow:inset 0 -3px 6px rgba(0,0,0,.4),0 6px 14px rgba(36,8,38,.45);
+    position:relative;
+  }
+  .medal::after{
+    content:"";position:absolute;inset:5px;border:1px dashed var(--gold-bright);border-radius:50%;opacity:.45;
+  }
+  /* recolor medallion per group */
+  .court-group.gm-group .medal{
+    background:radial-gradient(circle at 30% 30%, var(--peacock-warm) 0%, var(--peacock) 70%, var(--peacock-deep) 100%);
+  }
+  .court-group.fg-group .medal{
+    background:radial-gradient(circle at 30% 30%, var(--magenta-bright) 0%, var(--magenta) 70%, var(--aubergine) 100%);
+  }
+
+  .court-card .nm{
+    font-family:'Italiana',serif;font-size:17px;color:var(--ivory);line-height:1.15;
+    min-height:40px;display:flex;align-items:center;justify-content:center;
+  }
+  .court-card .rl{
+    font-family:'Cinzel',serif;font-size:8px;letter-spacing:.32em;color:var(--gold-bright);
+    text-transform:uppercase;margin-top:8px;padding-top:8px;
+    border-top:1px solid rgba(232,185,69,.3);
+  }
+
+  /* carousel controls */
+  .carousel-controls{
+    display:flex;justify-content:center;align-items:center;gap:10px;margin-top:14px;
+    position:relative;z-index:2;
+  }
+  .car-btn{
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--gold-bright);
+    background:rgba(0,0,0,.25);color:var(--gold-bright);cursor:pointer;
+    display:flex;align-items:center;justify-content:center;
+    transition:all .25s;
+  }
+  .car-btn:hover{background:var(--gold-bright);color:var(--aubergine-deep)}
+  .car-btn:disabled{opacity:.35;cursor:not-allowed}
+  .car-btn svg{width:14px;height:14px}
+  .car-dots{
+    display:flex;gap:6px;align-items:center;
+  }
+  .car-dot{
+    width:6px;height:6px;border-radius:50%;background:rgba(232,185,69,.3);
+    transition:all .25s;
+  }
+  .car-dot.on{background:var(--gold-bright);width:18px;border-radius:3px}
+  .car-count{
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.32em;color:var(--gold-pale);
+    margin:0 8px;text-transform:uppercase;
+  }
+
+  /* ─────────────────── 08 ROYAL REPLY ─────────────────── */
+  .reply{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(ellipse at 50% 0%, rgba(163,24,24,.32) 0%, transparent 55%),
+      linear-gradient(180deg, var(--ivory) 0%, var(--ivory-warm) 100%);
+    color:var(--ink);
+    padding:78px 28px 80px;text-align:center;
+  }
+  .reply::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.06;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .4 0 0 0 0 .2 0 0 0 0 .05 0 0 0 .85 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+    background-size:200px 200px;
+  }
+  .reply .kicker{color:var(--vermillion);position:relative;z-index:1}
+  .reply h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(46px,10vw,76px);line-height:.92;color:var(--vermillion);margin:16px 0 8px;
+  }
+  .reply h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--saffron-deep);font-weight:500}
+  .reply .deck{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--muted-light);
+    max-width:38ch;margin:6px auto 32px;font-size:17px;line-height:1.55;
+  }
+
+  /* Scroll-shaped reply card */
+  .scroll-card{
+    position:relative;z-index:1;
+    max-width:560px;margin:0 auto;text-align:left;
+    background:var(--ivory);
+    border:1.5px solid var(--saffron-deep);
+    padding:42px 28px 32px;
+  }
+  .scroll-card::before,.scroll-card::after{
+    content:"";position:absolute;left:0;right:0;height:14px;
+    background-image:radial-gradient(circle, var(--ivory-warm) 5px, transparent 5.5px);
+    background-size:20px 14px;
+  }
+  .scroll-card::before{top:-7px}
+  .scroll-card::after{bottom:-7px;transform:scaleY(-1)}
+
+  .scroll-card .head-ornament{
+    text-align:center;color:var(--saffron-deep);font-family:'Cinzel Decorative',serif;font-size:24px;
+    margin-bottom:10px;
+  }
+
+  .field{margin-bottom:20px}
+  .field label{
+    display:block;font-family:'Cinzel',serif;font-size:9.5px;letter-spacing:.36em;
+    color:var(--vermillion);margin-bottom:9px;text-transform:uppercase;font-weight:600;
+  }
+  .field label .num{
+    display:inline-block;width:22px;height:22px;
+    background:linear-gradient(180deg, var(--saffron) 0%, var(--saffron-deep) 100%);
+    color:var(--ivory);text-align:center;line-height:20px;font-size:9px;
+    margin-right:8px;border-radius:50%;
+    border:1px solid var(--gold-bright);
+  }
+  .input,.textarea{
+    width:100%;background:transparent;border:none;border-bottom:1.5px solid var(--saffron-deep);
+    padding:8px 2px;font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--ink);
+    outline:none;transition:border-color .2s;font-style:italic;
+  }
+  .textarea{min-height:60px;resize:none;line-height:1.5}
+  .input:focus,.textarea:focus{border-bottom-color:var(--vermillion)}
+  .input::placeholder,.textarea::placeholder{color:var(--muted-light);opacity:.7}
+
+  .attend{
+    display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--vermillion);
+  }
+  .attend button{
+    padding:14px;background:transparent;border:none;font-family:'Cinzel',serif;
+    font-size:10px;letter-spacing:.32em;color:var(--vermillion);cursor:pointer;
+    text-transform:uppercase;font-weight:600;transition:all .2s;
+  }
+  .attend button+button{border-left:1px solid var(--vermillion)}
+  .attend button.active{background:var(--vermillion);color:var(--gold-bright)}
+  .events-list{display:grid;gap:0;border:1px solid var(--saffron-deep)}
+  .ev-row{
+    display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;
+    padding:14px;cursor:pointer;background:rgba(248,233,196,.5);
+  }
+  .ev-row+.ev-row{border-top:1px solid rgba(168,80,26,.3)}
+  .ev-row input{
+    appearance:none;-webkit-appearance:none;width:18px;height:18px;border:1.5px solid var(--vermillion);
+    background:transparent;cursor:pointer;position:relative;flex-shrink:0;
+  }
+  .ev-row input:checked{background:var(--vermillion)}
+  .ev-row input:checked::after{
+    content:"✓";position:absolute;inset:0;color:var(--gold-bright);font-size:12px;text-align:center;line-height:16px;
+  }
+  .ev-row .nm{
+    font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--ink);font-style:italic;
+  }
+  .ev-row .nm em{
+    font-family:'Cinzel',serif;font-style:normal;font-size:8px;letter-spacing:.32em;color:var(--saffron-deep);
+    display:block;margin-bottom:2px;text-transform:uppercase;font-weight:600;
+  }
+  .ev-row .cnt{display:flex;align-items:center;gap:8px}
+  .ev-row .cnt button{
+    width:24px;height:24px;border:1px solid var(--vermillion);background:transparent;cursor:pointer;
+    color:var(--vermillion);font-size:14px;line-height:1;
+  }
+  .ev-row .cnt span{font-family:'Italiana',serif;font-size:18px;min-width:18px;text-align:center;color:var(--vermillion)}
+
+  .send{
+    width:100%;margin-top:12px;padding:18px;
+    background:linear-gradient(180deg, var(--vermillion) 0%, var(--vermillion-deep) 100%);
+    color:var(--gold-bright);border:1px solid var(--gold-bright);
+    font-family:'Cinzel',serif;font-size:11px;letter-spacing:.46em;text-transform:uppercase;cursor:pointer;
+    font-weight:700;transition:filter .25s;
+  }
+  .send:hover{filter:brightness(1.1)}
+  .success{display:none;text-align:center;padding:16px 6px 4px}
+  .success.show{display:block}
+  .success h3{font-family:'Italiana',serif;font-size:30px;color:var(--vermillion);margin-bottom:8px}
+  .success p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16.5px;color:var(--muted-light)}
+  .success .seal-mini{
+    margin:0 auto 14px;width:72px;height:72px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, var(--saffron-bright), var(--vermillion) 70%);
+    color:var(--gold-bright);display:flex;align-items:center;justify-content:center;
+    font-family:'Italiana',serif;font-size:34px;
+    box-shadow:inset 0 -3px 8px rgba(0,0,0,.4),0 6px 14px rgba(163,24,24,.3);
+    position:relative;border:1px solid var(--gold-bright);
+  }
+  .success .seal-mini::before{content:"";position:absolute;inset:5px;border:1px dashed var(--gold-bright);opacity:.5;border-radius:50%}
+
+  /* ─────────────────── 09 DIRECTORY ─────────────────── */
+  .directory{
+    position:relative;overflow:hidden;
+    background:linear-gradient(180deg, var(--peacock) 0%, var(--peacock-deep) 100%);
+    color:var(--ivory);
+    padding:74px 28px 70px;text-align:center;
+  }
+  .directory .jaali-bg{opacity:.06}
+  .directory .kicker{color:var(--gold-bright);position:relative;z-index:1}
+  .directory h2{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:clamp(46px,10vw,76px);line-height:.92;color:var(--ivory);margin:16px 0 8px;
+  }
+  .directory h2 em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-bright);font-weight:500}
+  .directory .deck{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold-pale);
+    max-width:38ch;margin:6px auto 32px;font-size:17px;line-height:1.55;
+  }
+  .dir{
+    position:relative;z-index:1;
+    max-width:620px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:14px;
+  }
+  @media(min-width:560px){.dir{grid-template-columns:1fr 1fr}}
+  .dir-card{
+    padding:18px;border:1px solid var(--gold-bright);background:rgba(0,0,0,.22);
+    display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;
+    position:relative;
+  }
+  .dir-card::before{
+    /* tiny diamond corner accents */
+    content:"";position:absolute;top:-4px;left:-4px;width:8px;height:8px;
+    background:var(--gold-bright);transform:rotate(45deg);
+  }
+  .dir-card::after{
+    content:"";position:absolute;bottom:-4px;right:-4px;width:8px;height:8px;
+    background:var(--gold-bright);transform:rotate(45deg);
+  }
+  .dir-card .who em{
+    font-family:'Cinzel',serif;font-size:8px;letter-spacing:.36em;color:var(--gold-bright);
+    text-transform:uppercase;font-weight:600;display:block;margin-bottom:4px;
+  }
+  .dir-card .who .nm{
+    font-family:'Italiana',serif;font-size:22px;color:var(--ivory);line-height:1.1;
+  }
+  .dir-card .who .num{
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14.5px;color:var(--gold-pale);
+    margin-top:4px;display:block;
+  }
+  .dir-card .reach{display:flex;gap:6px;flex-shrink:0}
+  .ico{
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--gold-bright);
+    display:flex;align-items:center;justify-content:center;color:var(--gold-bright);
+    transition:all .25s;background:rgba(0,0,0,.2);
+  }
+  .ico:hover{background:var(--gold-bright);color:var(--peacock-deep)}
+  .ico.wa:hover{background:#25D366;color:var(--ivory);border-color:#25D366}
+  .ico svg{width:14px;height:14px}
+
+  /* ─────────────────── 10 COLOPHON ─────────────────── */
+  .colophon{
+    background:var(--aubergine-deep);color:var(--gold-pale);text-align:center;
+    padding:54px 24px 36px;position:relative;overflow:hidden;
+  }
+  .colophon::before{
+    content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);
+    width:160px;height:1px;background:var(--gold);opacity:.55;
+  }
+  .colophon::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.05;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><g fill='none' stroke='%23e8b945' stroke-width='.5'><path d='M40 6 L74 40 L40 74 L6 40 Z'/></g></svg>");
+    background-size:50px 50px;
+  }
+  .colophon .lotus{margin:0 auto 16px;width:70px;color:var(--gold-bright);position:relative;z-index:1}
+  .colophon .mark{
+    position:relative;z-index:1;
+    font-family:'Italiana',serif;font-size:40px;color:var(--ivory);line-height:1;
+  }
+  .colophon .mark em{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-bright);font-weight:500}
+  .colophon .line{
+    position:relative;z-index:1;
+    font-family:'Cormorant Garamond',serif;font-style:italic;font-size:16px;color:var(--gold-pale);
+    margin:14px 0 22px;
+  }
+  .colophon .imprint{
+    position:relative;z-index:1;
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Cinzel',serif;font-size:9px;letter-spacing:.46em;color:var(--gold);font-weight:600;
+    padding:8px 16px;border:1px solid var(--gold);
+  }
+  .colophon .imprint b{color:var(--gold-bright)}
+
+  /* sticky monogram */
+  #stickyMono{
+    position:fixed;top:14px;left:50%;transform:translateX(-50%) translateY(-80px);
+    z-index:200;width:48px;height:48px;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%, var(--saffron-bright), var(--vermillion) 75%);
+    color:var(--gold-bright);display:flex;align-items:center;justify-content:center;
+    font-family:'Italiana',serif;font-size:18px;
+    border:1px solid var(--gold-bright);
+    box-shadow:inset 0 -2px 6px rgba(0,0,0,.4),0 6px 16px rgba(36,8,38,.6);
+    transition:transform .35s ease;
+  }
+  #stickyMono.show{transform:translateX(-50%) translateY(0)}
+  #stickyMono em{font-family:'Playfair Display',serif;font-style:italic;font-size:.65em;color:var(--gold-pale);margin:0 1px}
+
+  /* toast */
+  .toast{
+    position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(60px);
+    background:var(--vermillion);color:var(--gold-bright);padding:12px 22px;border:1px solid var(--gold-bright);
+    font-family:'Cinzel',serif;font-size:10px;letter-spacing:.34em;text-transform:uppercase;font-weight:600;
+    opacity:0;transition:all .35s;z-index:9999;pointer-events:none;
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div id="stickyMono">A<em>&amp;</em>J</div>
+
+<!-- ═════════════════════════════════════════════════════════════
+     01 — THRONE ROOM HERO
+     ═════════════════════════════════════════════════════════════ -->
+<section class="throne">
+  <!-- radiating sunburst rays -->
+  <svg class="sunburst" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="rayGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#e8b945" stop-opacity=".4"/>
+        <stop offset="60%" stop-color="#e8b945" stop-opacity=".06"/>
+        <stop offset="100%" stop-color="#e8b945" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <g stroke="#e8b945" stroke-width=".6" fill="none" opacity=".55">
+      <line x1="400" y1="400" x2="400" y2="0"/>
+      <line x1="400" y1="400" x2="800" y2="400"/>
+      <line x1="400" y1="400" x2="400" y2="800"/>
+      <line x1="400" y1="400" x2="0" y2="400"/>
+      <line x1="400" y1="400" x2="120" y2="120"/>
+      <line x1="400" y1="400" x2="680" y2="120"/>
+      <line x1="400" y1="400" x2="680" y2="680"/>
+      <line x1="400" y1="400" x2="120" y2="680"/>
+      <line x1="400" y1="400" x2="260" y2="0"/>
+      <line x1="400" y1="400" x2="540" y2="0"/>
+      <line x1="400" y1="400" x2="800" y2="260"/>
+      <line x1="400" y1="400" x2="800" y2="540"/>
+      <line x1="400" y1="400" x2="540" y2="800"/>
+      <line x1="400" y1="400" x2="260" y2="800"/>
+      <line x1="400" y1="400" x2="0" y2="540"/>
+      <line x1="400" y1="400" x2="0" y2="260"/>
+    </g>
+    <circle cx="400" cy="400" r="380" fill="url(#rayGrad)"/>
+    <circle cx="400" cy="400" r="320" fill="none" stroke="#e8b945" stroke-width=".5" opacity=".35"/>
+    <circle cx="400" cy="400" r="260" fill="none" stroke="#e8b945" stroke-width=".4" opacity=".25"/>
+  </svg>
+
+  <div class="top-row">
+    <div><span class="em">NEW YORK</span></div>
+    <div>· THRISSUR ·</div>
+    <div><span class="em">TORONTO</span></div>
+  </div>
+
+  <!-- PEACOCK SVG -->
+  <div class="peacock-wrap">
+    <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <!-- crown / crest feathers -->
+      <g stroke="#e8b945" stroke-width="1.3" stroke-linecap="round">
+        <line x1="100" y1="14" x2="100" y2="34"/><circle cx="100" cy="11" r="3.5" fill="#e8b945"/>
+        <line x1="86" y1="18" x2="92" y2="34"/><circle cx="84" cy="15" r="3" fill="#e8b945"/>
+        <line x1="114" y1="18" x2="108" y2="34"/><circle cx="116" cy="15" r="3" fill="#e8b945"/>
+        <line x1="72" y1="26" x2="84" y2="38"/><circle cx="70" cy="23" r="2.5" fill="#e8b945"/>
+        <line x1="128" y1="26" x2="116" y2="38"/><circle cx="130" cy="23" r="2.5" fill="#e8b945"/>
+      </g>
+      <!-- body -->
+      <path d="M100 32 C 92 32 86 38 86 48 C 86 60 92 70 100 78 C 108 70 114 60 114 48 C 114 38 108 32 100 32 Z"
+            fill="#0c5765" stroke="#e8b945" stroke-width="1.2"/>
+      <!-- eye -->
+      <circle cx="96" cy="46" r="2" fill="#e8b945"/>
+      <!-- beak -->
+      <path d="M86 50 L78 52 L86 54 Z" fill="#d96d22"/>
+      <!-- tail feathers — many ovals fanning out -->
+      <g stroke="#e8b945" stroke-width=".7" fill="none" opacity=".95">
+        <!-- center -->
+        <ellipse cx="100" cy="120" rx="9" ry="40" fill="#0c5765" stroke="#e8b945"/>
+        <circle cx="100" cy="148" r="6" fill="#a8266d" stroke="#e8b945" stroke-width=".6"/>
+        <circle cx="100" cy="148" r="2.5" fill="#e8b945"/>
+        <!-- left fan -->
+        <ellipse cx="76" cy="118" rx="8" ry="38" transform="rotate(-18 76 118)" fill="#157084" stroke="#e8b945"/>
+        <circle cx="68" cy="142" r="5" fill="#3a1240" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="68" cy="142" r="2" fill="#e8b945"/>
+        <ellipse cx="56" cy="112" rx="7" ry="34" transform="rotate(-34 56 112)" fill="#0c5765" stroke="#e8b945"/>
+        <circle cx="42" cy="132" r="4.5" fill="#a8266d" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="42" cy="132" r="1.8" fill="#e8b945"/>
+        <ellipse cx="40" cy="102" rx="6" ry="28" transform="rotate(-50 40 102)" fill="#157084" stroke="#e8b945"/>
+        <circle cx="24" cy="116" r="4" fill="#3a1240" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="24" cy="116" r="1.6" fill="#e8b945"/>
+        <!-- right fan (mirror) -->
+        <ellipse cx="124" cy="118" rx="8" ry="38" transform="rotate(18 124 118)" fill="#157084" stroke="#e8b945"/>
+        <circle cx="132" cy="142" r="5" fill="#3a1240" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="132" cy="142" r="2" fill="#e8b945"/>
+        <ellipse cx="144" cy="112" rx="7" ry="34" transform="rotate(34 144 112)" fill="#0c5765" stroke="#e8b945"/>
+        <circle cx="158" cy="132" r="4.5" fill="#a8266d" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="158" cy="132" r="1.8" fill="#e8b945"/>
+        <ellipse cx="160" cy="102" rx="6" ry="28" transform="rotate(50 160 102)" fill="#157084" stroke="#e8b945"/>
+        <circle cx="176" cy="116" r="4" fill="#3a1240" stroke="#e8b945" stroke-width=".5"/>
+        <circle cx="176" cy="116" r="1.6" fill="#e8b945"/>
+      </g>
+      <!-- feet -->
+      <g stroke="#e8b945" stroke-width="1" stroke-linecap="round">
+        <line x1="96" y1="78" x2="94" y2="86"/>
+        <line x1="104" y1="78" x2="106" y2="86"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="crown-band">
+    <span class="gem"></span>
+    <span>By Grace of God</span>
+    <span class="gem"></span>
+    <span>&amp; Two Houses</span>
+    <span class="gem"></span>
+  </div>
+
+  <div class="arch-stage">
+    <svg class="arch" viewBox="0 0 560 280" preserveAspectRatio="none">
+      <!-- cusped Mughal arch surrounding the names -->
+      <path d="M20 280 L20 140 Q20 60 100 40 Q160 30 200 60 Q230 80 240 110 Q260 50 280 50 Q300 50 320 110 Q330 80 360 60 Q400 30 460 40 Q540 60 540 140 L540 280 Z"
+            fill="none" stroke="#e8b945" stroke-width="1.2" opacity=".7"/>
+      <path d="M30 280 L30 144 Q30 70 102 52 Q160 44 198 70 Q220 88 232 116 Q260 68 280 68 Q300 68 328 116 Q340 88 362 70 Q400 44 458 52 Q530 70 530 144 L530 280 Z"
+            fill="none" stroke="#e8b945" stroke-width=".5" opacity=".4"/>
+    </svg>
+
+    <h1>Akhila<span class="amp">&amp;</span>Jevins</h1>
+  </div>
+
+  <p class="declare">
+    Together with their families, we humbly request the honour of your presence as they are joined this August in Holy Matrimony.
+  </p>
+
+  <div class="royal-date">
+    <div class="day-of-week">— Saturday —</div>
+    <div class="grid">
+      <div><div class="val">22</div><span class="lbl">DAY</span></div>
+      <div class="sep"></div>
+      <div><div class="val large">VIII</div><span class="lbl">MONTH</span></div>
+      <div class="sep"></div>
+      <div><div class="val">26</div><span class="lbl">YEAR · MMXXVI</span></div>
+    </div>
+  </div>
+
+  <div class="city-line">
+    <span>THRISSUR</span><span class="diamond">❖</span><span>KERALA</span><span class="diamond">❖</span><span>INDIA</span>
+  </div>
+
+  <div class="scroll-cue">
+    <span>UNROLL THE FIRMAN</span>
+    <span class="arrow">▼</span>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     02 — FIRMAN (decree on ivory)
+     ═════════════════════════════════════════════════════════════ -->
+<section class="firman reveal">
+  <div class="border-deco"></div>
+
+  <svg class="corner tl" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+    <!-- paisley + leaf -->
+    <path d="M8 56 Q8 8 56 8" stroke-width="1"/>
+    <path d="M14 50 Q22 22 50 22" stroke-width=".8"/>
+    <path d="M20 40 Q26 28 42 26 Q34 32 32 40 Q26 42 20 40 Z" fill="currentColor" opacity=".25"/>
+    <circle cx="32" cy="34" r="2" fill="currentColor"/>
+    <path d="M20 36 Q14 32 12 22 Q22 16 30 16" stroke-width=".5"/>
+  </svg>
+  <svg class="corner tr" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M8 56 Q8 8 56 8" stroke-width="1"/>
+    <path d="M14 50 Q22 22 50 22" stroke-width=".8"/>
+    <path d="M20 40 Q26 28 42 26 Q34 32 32 40 Q26 42 20 40 Z" fill="currentColor" opacity=".25"/>
+    <circle cx="32" cy="34" r="2" fill="currentColor"/>
+  </svg>
+  <svg class="corner bl" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M8 56 Q8 8 56 8" stroke-width="1"/>
+    <path d="M14 50 Q22 22 50 22" stroke-width=".8"/>
+    <path d="M20 40 Q26 28 42 26 Q34 32 32 40 Q26 42 20 40 Z" fill="currentColor" opacity=".25"/>
+    <circle cx="32" cy="34" r="2" fill="currentColor"/>
+  </svg>
+  <svg class="corner br" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M8 56 Q8 8 56 8" stroke-width="1"/>
+    <path d="M14 50 Q22 22 50 22" stroke-width=".8"/>
+    <path d="M20 40 Q26 28 42 26 Q34 32 32 40 Q26 42 20 40 Z" fill="currentColor" opacity=".25"/>
+    <circle cx="32" cy="34" r="2" fill="currentColor"/>
+  </svg>
+
+  <div class="kicker">— Be It Hereby Proclaimed —</div>
+  <h2>The Royal <em>Firman</em></h2>
+
+  <div class="paisley-band">
+    <div class="ln"></div>
+    <svg viewBox="0 0 60 24" fill="none" stroke="currentColor" stroke-width=".8">
+      <path d="M30 4 Q40 4 44 12 Q44 22 30 22 Q16 22 16 12 Q20 4 30 4 Z" fill="currentColor" fill-opacity=".22"/>
+      <circle cx="30" cy="13" r="2.5" fill="currentColor"/>
+      <path d="M16 12 Q8 12 4 18" stroke-width=".6"/>
+      <path d="M44 12 Q52 12 56 18" stroke-width=".6"/>
+    </svg>
+    <div class="ln"></div>
+  </div>
+
+  <div class="decree">
+    <p>Be it hereby proclaimed that, with hearts full of joy and gratitude to God, the houses of <b>Kumbalamthadathil</b> and <b>Kummanamchery</b> shall come together to witness and bless the joining in Holy Matrimony of their beloved children, Akhila and Jevins.</p>
+    <p>The festivities shall unfold across three sacred occasions — the <b>Madhuramveppu</b> hosted by the bride's family in Piravom; the <b>Wedding Ceremony</b> solemnised at Our Lady of Lourdes Metropolitan Cathedral, Thrissur; and the <b>Reception</b> hosted by the groom's family.</p>
+    <p>Your presence is the highest honour we may ask, your blessing the dearest gift you could bestow. Pray accept this firman, mark the day, and return word of your reply.</p>
+
+    <div class="signed">
+      Akhila <em>&amp;</em> Jevins
+      <span>— THE BRIDE &amp; THE GROOM —</span>
+    </div>
+  </div>
+
+  <!-- MEDALLION SEAL -->
+  <div class="medallion">
+    <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <defs>
+        <radialGradient id="medGrad" cx="30%" cy="30%" r="70%">
+          <stop offset="0%" stop-color="#e88a3b"/>
+          <stop offset="60%" stop-color="#a31818"/>
+          <stop offset="100%" stop-color="#6e1010"/>
+        </radialGradient>
+      </defs>
+      <circle cx="64" cy="64" r="60" fill="url(#medGrad)" stroke="#e8b945" stroke-width="1.5"/>
+      <!-- petal/lotus inner ring -->
+      <g stroke="#e8b945" stroke-width=".8" fill="none" opacity=".75">
+        <circle cx="64" cy="64" r="50" stroke-dasharray="2,3"/>
+        <circle cx="64" cy="64" r="44"/>
+      </g>
+      <!-- 16 petals -->
+      <g fill="#e8b945" opacity=".55">
+        <path d="M64 22 L67 38 L64 44 L61 38 Z"/>
+        <path d="M106 64 L90 67 L84 64 L90 61 Z"/>
+        <path d="M64 106 L67 90 L64 84 L61 90 Z"/>
+        <path d="M22 64 L38 67 L44 64 L38 61 Z"/>
+        <path d="M94 34 L82 42 L78 42 L82 32 Z" transform="rotate(45 64 64)"/>
+        <path d="M94 34 L82 42 L78 42 L82 32 Z" transform="rotate(135 64 64)"/>
+        <path d="M94 34 L82 42 L78 42 L82 32 Z" transform="rotate(225 64 64)"/>
+        <path d="M94 34 L82 42 L78 42 L82 32 Z" transform="rotate(315 64 64)"/>
+      </g>
+    </svg>
+    <div class="center-text">
+      <div class="mono">A<em>&amp;</em>J</div>
+      <div class="yr">MMXXVI</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     03 — TWO HOUSES (saffron + peacock)
+     ═════════════════════════════════════════════════════════════ -->
+<div class="houses">
+
+  <section class="house-card house-bride reveal">
+    <div class="jaali-bg"></div>
+
+    <div class="arch-frame-wrap">
+      <svg class="arch-svg" viewBox="0 0 380 480" preserveAspectRatio="none">
+        <path d="M12 478 L12 200 Q12 90 100 60 Q150 46 190 80 Q210 100 220 130 Q240 70 260 70 Q280 70 300 130 Q310 100 330 80 Q380 40 388 130 Q392 200 388 220 L388 478 Z" opacity="0"/>
+        <path d="M16 476 L16 200 Q16 100 100 72 Q150 60 188 92 Q210 110 220 138 Q240 82 260 82 Q280 82 300 138 Q312 110 330 92 Q380 56 368 200 L368 476 Z"/>
+        <path class="inner" d="M26 466 L26 204 Q26 110 104 84 Q150 74 186 102 Q208 120 218 144 Q238 96 260 96 Q282 96 302 144 Q312 120 330 102 Q368 76 358 204 L358 466 Z"/>
+      </svg>
+
+      <div class="crest">A</div>
+      <div class="label">House of the Bride</div>
+      <h3>Akhila Jaimon</h3>
+      <div class="city">NEW YORK</div>
+
+      <dl>
+        <div><dt>Parents</dt><dd>Jai Kumbalamthadathil Paul &amp; Mini Jai</dd></div>
+        <div><dt>Sisters</dt><dd>Amisha Jaimon<span class="young">YOUNGER</span><br>Goria Jaimon<span class="young">YOUNGER</span></dd></div>
+        <div><dt>Paternal Grandparents</dt><dd>Kuruvilla Paulose &amp; Ammini Paulose</dd></div>
+        <div><dt>Maternal Grandparents</dt><dd>E. V. Kuriakose &amp; Valsamma Chacko</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="house-card house-groom reveal">
+    <div class="jaali-bg"></div>
+
+    <div class="arch-frame-wrap">
+      <svg class="arch-svg" viewBox="0 0 380 480" preserveAspectRatio="none">
+        <path d="M16 476 L16 200 Q16 100 100 72 Q150 60 188 92 Q210 110 220 138 Q240 82 260 82 Q280 82 300 138 Q312 110 330 92 Q380 56 368 200 L368 476 Z"/>
+        <path class="inner" d="M26 466 L26 204 Q26 110 104 84 Q150 74 186 102 Q208 120 218 144 Q238 96 260 96 Q282 96 302 144 Q312 120 330 102 Q368 76 358 204 L358 466 Z"/>
+      </svg>
+
+      <div class="crest">J</div>
+      <div class="label">House of the Groom</div>
+      <h3>Jevins Kummanamcherry Joy</h3>
+      <div class="city">TORONTO</div>
+
+      <dl>
+        <div><dt>Parents</dt><dd>Joy Kummanamchery Lonappan &amp; Swapna Joy</dd></div>
+        <div><dt>Sister</dt><dd>Minnu Maria K. Joy<span class="young">YOUNGER</span></dd></div>
+        <div><dt>Paternal Grandparents</dt><dd>Late K. P. Lonappan &amp; Late Mariam Lonappan</dd></div>
+        <div><dt>Maternal Grandparents</dt><dd>T. V. Jose &amp; Celine Jose</dd></div>
+      </dl>
+    </div>
+  </section>
+</div>
+
+<!-- ═════════════════════════════════════════════════════════════
+     04 — SCRIPTURE PILLAR
+     ═════════════════════════════════════════════════════════════ -->
+<section class="pillar reveal">
+  <!-- lotus -->
+  <svg class="lotus-deco" viewBox="0 0 60 36" fill="none" stroke="currentColor" stroke-width="1.2">
+    <path d="M30 32 Q12 18 6 4 Q18 6 30 24 Q42 6 54 4 Q48 18 30 32 Z" fill="currentColor" fill-opacity=".18"/>
+    <path d="M30 32 Q22 14 22 4 Q26 8 30 24 Q34 8 38 4 Q38 14 30 32 Z" fill="currentColor" fill-opacity=".25"/>
+    <circle cx="30" cy="28" r="2" fill="currentColor"/>
+  </svg>
+  <blockquote>
+    Love is patient, love is kind. It always protects, always trusts, always hopes, always perseveres.
+  </blockquote>
+  <div class="ref">— I CORINTHIANS · XIII · 4–7 —</div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     05 — DURBAR / PROGRAMME
+     ═════════════════════════════════════════════════════════════ -->
+<section class="durbar reveal">
+  <div class="kicker">— Programme of the Durbar —</div>
+  <h2>Three <em>Sacred</em><br>Occasions</h2>
+  <p class="deck">A Madhuramveppu, a Holy Matrimony, and a Reception — kindly join us for the occasions you are able to attend.</p>
+
+  <div class="events">
+
+    <div class="durbar-event">
+      <div class="arch-cap">
+        <div class="roman">I</div>
+        <h3>Madhuramveppu</h3>
+        <div class="tag">The first sweetness — at the bride's home.</div>
+      </div>
+      <div class="body">
+        <div class="meta">
+          <div>
+            <div class="lbl">When</div>
+            <div class="val">Wed · 19 Aug 2026</div>
+            <div class="sub">6:00 PM onwards</div>
+          </div>
+          <div>
+            <div class="lbl">Where</div>
+            <div class="val">Kumbalamthadathil House</div>
+            <div class="sub">Mulakulam North PO,<br>Piravom · 686664</div>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="raja-btn" href="https://maps.app.goo.gl/8HcQC1Aoh8WDVyvm6" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+          <button class="raja-btn outline" onclick="addToCal('Madhuramveppu — Akhila &amp; Jevins','20260819T180000','20260819T210000','Kumbalamthadathil House, Mulakulam North PO, Piravom 686664')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Calendar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="durbar-event">
+      <div class="arch-cap">
+        <div class="roman">II</div>
+        <h3>Holy Matrimony</h3>
+        <div class="tag">Our vows, kneeling at the Cathedral.</div>
+      </div>
+      <div class="body">
+        <div class="meta">
+          <div>
+            <div class="lbl">When</div>
+            <div class="val">Sat · 22 Aug 2026</div>
+            <div class="sub">9:30 AM – 10:30 AM</div>
+          </div>
+          <div>
+            <div class="lbl">Where</div>
+            <div class="val">Our Lady of Lourdes Cathedral</div>
+            <div class="sub">East Fort, Thrissur · 680005</div>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="raja-btn" href="https://maps.app.goo.gl/MsCnoL1d4eghAofZA" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+          <button class="raja-btn outline" onclick="addToCal('Wedding Ceremony — Akhila &amp; Jevins','20260822T093000','20260822T103000','Our Lady of Lourdes Metropolitan Cathedral, Thrissur')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Calendar
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="durbar-event">
+      <div class="arch-cap">
+        <div class="roman">III</div>
+        <h3>The Reception</h3>
+        <div class="tag">A feast hosted by the groom's family.</div>
+      </div>
+      <div class="body">
+        <div class="meta">
+          <div>
+            <div class="lbl">When</div>
+            <div class="val">Sat · 22 Aug 2026</div>
+            <div class="sub">12:00 PM – 3:00 PM</div>
+          </div>
+          <div>
+            <div class="lbl">Where</div>
+            <div class="val">Chakolas Pavilion</div>
+            <div class="sub">Anchery Chira, Kuttanellur,<br>Thrissur · 680014</div>
+          </div>
+        </div>
+        <div class="actions">
+          <a class="raja-btn" href="https://maps.app.goo.gl/QfefH2r4p6LDc8Du5" target="_blank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Directions
+          </a>
+          <button class="raja-btn outline" onclick="addToCal('Wedding Reception — Akhila &amp; Jevins','20260822T120000','20260822T150000','Chakolas Pavilion Convention Centre, Kuttanellur, Thrissur')">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            Calendar
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="res-note">
+    <div class="ic"><span class="amp">&amp;</span></div>
+    <div>
+      <div class="lbl">GROOM'S RESIDENCE</div>
+      <div class="body">69, 4th Street, Island Avenue, Poonkunnam, Thrissur · 680002</div>
+      <a class="link" href="https://maps.app.goo.gl/Jazob3XLL6WxVkku8" target="_blank">→ GET DIRECTIONS</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     06 — CHRONICLE
+     ═════════════════════════════════════════════════════════════ -->
+<section class="chronicle reveal">
+  <div class="kicker">— The Royal Chronicle —</div>
+  <h2>A Love in <em>Five</em><br>Chapters</h2>
+  <p class="deck">Eight years across two countries — bound by long-distance letters, late-night calls, and an unbreakable promise.</p>
+
+  <div class="timeline">
+    <div class="chapter">
+      <div class="row"><span class="yr">2018</span><span class="where">The Beginning</span></div>
+      <h4>Two souls, two cities</h4>
+      <p>A first message, a longer conversation, and the quiet sense that something rare had begun between New York and Toronto.</p>
+    </div>
+    <div class="chapter">
+      <div class="row"><span class="yr">2019 — 2023</span><span class="where">Long Distance</span></div>
+      <h4>Across every ocean</h4>
+      <p>Countless flights, late-night calls and time-zone mathematics. A love that crossed every border it met.</p>
+    </div>
+    <div class="chapter">
+      <div class="row"><span class="yr">April 2025</span><span class="where">The Proposal</span></div>
+      <h4>One perfect question</h4>
+      <p>One knee, one ring, one tear-streaked yes — and the rest of our story written from this single answer.</p>
+    </div>
+    <div class="chapter">
+      <div class="row"><span class="yr">August 2025</span><span class="where">Engagement</span></div>
+      <h4>Blessed by our families</h4>
+      <p>Two houses gathered, two prayers said. We were officially promised to one another.</p>
+    </div>
+    <div class="chapter">
+      <div class="row"><span class="yr">August 2026</span><span class="where">Now &amp; Always</span></div>
+      <h4>Forever begins</h4>
+      <p>We kneel at the Cathedral, and a long-distance love finally becomes a shared address.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     07 — DURBAR HALL — WEDDING PARTY
+     ═════════════════════════════════════════════════════════════ -->
+<section class="durbar-hall reveal">
+  <div class="kicker">— Our Beloved Durbar —</div>
+  <h2>The <em>Wedding</em><br>Company</h2>
+  <p class="deck">Sisters, brothers, dearest friends — those who shall stand beside us on the day.</p>
+
+  <div class="party-group bm-group">
+    <div class="party-banner"><span class="gem"></span> Bridesmaids <span class="gem"></span></div>
+    <div class="court-carousel">
+      <div class="court-track" data-carousel>
+        <div class="court-card"><div class="medal">M</div><div class="nm">Minnu Maria K. Joy</div><div class="rl">Sister of Groom</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Amisha Jaimon</div><div class="rl">Sister of Bride</div></div>
+        <div class="court-card"><div class="medal">G</div><div class="nm">Goria Jaimon</div><div class="rl">Sister of Bride</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Angel Santhosh</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Ansu Sara Philip</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Ann Maria George</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">C</div><div class="nm">Carol Merlit Ebin</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Devika Gopan</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">J</div><div class="nm">Johanna Jenu</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">J</div><div class="nm">Jiya Jenu</div><div class="rl">Bridesmaid</div></div>
+        <div class="court-card"><div class="medal">L</div><div class="nm">Laxmi Vijayan</div><div class="rl">Bridesmaid</div></div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="car-btn" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <span class="car-count" data-count>01 / 11</span>
+      <button class="car-btn" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+
+  <div class="party-group gm-group">
+    <div class="party-banner"><span class="gem"></span> Groomsmen <span class="gem"></span></div>
+    <div class="court-carousel">
+      <div class="court-track" data-carousel>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Dhananjai Rajaram</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Aditya Anantharaman</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Dhanush Dileep</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">L</div><div class="nm">Lihan Abdul</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Anthony Varghese</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Don Davis Anil</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Anosh Antony Shijo</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Aiden Joseph Shijo</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Ashwel Santheep K.</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Amal Joseph</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">C</div><div class="nm">Cyril Johny</div><div class="rl">Groomsman</div></div>
+        <div class="court-card"><div class="medal">R</div><div class="nm">Renise Raj</div><div class="rl">Groomsman</div></div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="car-btn" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <span class="car-count" data-count>01 / 12</span>
+      <button class="car-btn" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+
+  <div class="party-group fg-group">
+    <div class="party-banner"><span class="gem"></span> Flower Girl &amp; Bloom Team <span class="gem"></span></div>
+    <div class="court-carousel">
+      <div class="court-track" data-carousel>
+        <div class="court-card"><div class="medal">S</div><div class="nm">Saya Rebecca Kurian</div><div class="rl">Flower Girl</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Ayin Rebecca Anish</div><div class="rl">Bloom Team</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Abijah Santhosh</div><div class="rl">Bloom Team</div></div>
+        <div class="court-card"><div class="medal">A</div><div class="nm">Anna Rose Anish</div><div class="rl">Bloom Team</div></div>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Diya Anna Kurian</div><div class="rl">Bloom Team</div></div>
+        <div class="court-card"><div class="medal">D</div><div class="nm">Diyaah Mariam Jithu</div><div class="rl">Bloom Team</div></div>
+        <div class="court-card"><div class="medal">R</div><div class="nm">Rachel Thomas</div><div class="rl">Bloom Team</div></div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="car-btn" data-prev aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <span class="car-count" data-count>01 / 07</span>
+      <button class="car-btn" data-next aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     08 — ROYAL REPLY (RSVP)
+     ═════════════════════════════════════════════════════════════ -->
+<section class="reply reveal">
+  <div class="kicker">— By 15 July 2026 —</div>
+  <h2>The Royal <em>Reply</em></h2>
+  <p class="deck">Sign your name, mark the occasions, and send word — that we may prepare a place for you at our table.</p>
+
+  <div class="scroll-card">
+    <div class="head-ornament">❦ ❦ ❦</div>
+
+    <div id="replyForm">
+      <div class="field">
+        <label><span class="num">I</span>YOUR NAME</label>
+        <input class="input" id="r-name" placeholder="As you'd like it on your place card"/>
+      </div>
+
+      <div class="field">
+        <label><span class="num">II</span>SHALL YOU JOIN US?</label>
+        <div class="attend">
+          <button type="button" data-att="yes" class="active">— With Joy, Yes —</button>
+          <button type="button" data-att="no">— Sadly, No —</button>
+        </div>
+      </div>
+
+      <div class="field" id="attendBlock">
+        <label><span class="num">III</span>OCCASIONS YOU'LL ATTEND</label>
+        <div class="events-list">
+          <label class="ev-row">
+            <input type="checkbox" checked>
+            <span class="nm"><em>I · Wed · 19 Aug</em>Madhuramveppu</span>
+            <span class="cnt"><button type="button" data-dec>−</button><span data-count>1</span><button type="button" data-inc>+</button></span>
+          </label>
+          <label class="ev-row">
+            <input type="checkbox" checked>
+            <span class="nm"><em>II · Sat · 22 Aug</em>Wedding Ceremony</span>
+            <span class="cnt"><button type="button" data-dec>−</button><span data-count>1</span><button type="button" data-inc>+</button></span>
+          </label>
+          <label class="ev-row">
+            <input type="checkbox" checked>
+            <span class="nm"><em>III · Sat · 22 Aug</em>Reception</span>
+            <span class="cnt"><button type="button" data-dec>−</button><span data-count>1</span><button type="button" data-inc>+</button></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="field">
+        <label><span class="num">IV</span>A WORD FOR THE COUPLE</label>
+        <textarea class="textarea" id="r-msg" placeholder="A blessing, a wish, a memory…"></textarea>
+      </div>
+
+      <button class="send" id="r-send">Send My Reply &nbsp;⟶</button>
+    </div>
+
+    <div class="success" id="replySuccess">
+      <div class="seal-mini">✓</div>
+      <h3>Thank You.</h3>
+      <p>Your reply has been received with gratitude. We cannot wait to celebrate with you.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     09 — DIRECTORY
+     ═════════════════════════════════════════════════════════════ -->
+<section class="directory reveal">
+  <div class="jaali-bg"></div>
+  <div class="kicker">— The Royal Household —</div>
+  <h2>A Line to the <em>Hosts</em></h2>
+  <p class="deck">Reach the bride, the groom, or our fathers — anytime.</p>
+
+  <div class="dir">
+    <div class="dir-card">
+      <div class="who">
+        <em>BRIDE'S FATHER</em>
+        <div class="nm">Jai</div>
+        <span class="num">+1 347 635 3087</span>
+      </div>
+      <div class="reach">
+        <a class="ico wa" href="https://wa.me/13476353087" target="_blank" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A12 12 0 003.48 20.52L2 22l1.55-1.45A12 12 0 1020.52 3.48z"/></svg>
+        </a>
+        <a class="ico" href="tel:+13476353087" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="dir-card">
+      <div class="who">
+        <em>GROOM'S FATHER</em>
+        <div class="nm">Joy</div>
+        <span class="num">+91 98474 98562</span>
+      </div>
+      <div class="reach">
+        <a class="ico" href="tel:+919847498562" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="dir-card">
+      <div class="who">
+        <em>THE BRIDE</em>
+        <div class="nm">Akhila</div>
+        <span class="num">+1 516 727 6316</span>
+      </div>
+      <div class="reach">
+        <a class="ico wa" href="https://wa.me/15167276316" target="_blank" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A12 12 0 003.48 20.52L2 22l1.55-1.45A12 12 0 1020.52 3.48z"/></svg>
+        </a>
+        <a class="ico" href="tel:+15167276316" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="dir-card">
+      <div class="who">
+        <em>THE GROOM</em>
+        <div class="nm">Jevins</div>
+        <span class="num">+1 646 236 4744</span>
+      </div>
+      <div class="reach">
+        <a class="ico wa" href="https://wa.me/16472364744" target="_blank" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A12 12 0 003.48 20.52L2 22l1.55-1.45A12 12 0 1020.52 3.48z"/></svg>
+        </a>
+        <a class="ico" href="tel:+16472364744" aria-label="Call">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════════════════════════════════════════
+     10 — COLOPHON
+     ═════════════════════════════════════════════════════════════ -->
+<footer class="colophon">
+  <svg class="lotus" viewBox="0 0 70 40" fill="none" stroke="currentColor" stroke-width="1.4">
+    <path d="M35 36 Q12 22 4 4 Q22 6 35 28 Q48 6 66 4 Q58 22 35 36 Z" fill="currentColor" fill-opacity=".18"/>
+    <path d="M35 36 Q24 14 22 4 Q28 8 35 28 Q42 8 48 4 Q46 14 35 36 Z" fill="currentColor" fill-opacity=".28"/>
+    <circle cx="35" cy="32" r="2" fill="currentColor"/>
+  </svg>
+  <div class="mark">A<em>&amp;</em>J</div>
+  <p class="line">With love &amp; gratitude — from our families to yours,<br>we shall see you in Thrissur this August.</p>
+  <div class="imprint">INVITATION BY <b>DIGIWED</b> · MMXXVI</div>
+</footer>
+
+<div class="toast" id="toast">Added to calendar</div>
+
+<script>
+  /* sticky monogram */
+  const stick=document.getElementById('stickyMono');
+  window.addEventListener('scroll',()=>{stick.classList.toggle('show',window.scrollY>540)});
+
+  /* reveal */
+  const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('on')),{threshold:.06});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  /* attend */
+  const attBtns=document.querySelectorAll('.attend button');let attending='yes';
+  const attendBlock=document.getElementById('attendBlock');
+  attBtns.forEach(b=>b.addEventListener('click',()=>{
+    attBtns.forEach(x=>x.classList.remove('active'));b.classList.add('active');
+    attending=b.dataset.att;attendBlock.style.display=attending==='yes'?'block':'none';
+  }));
+
+  /* counters */
+  document.querySelectorAll('.ev-row').forEach(ec=>{
+    const dec=ec.querySelector('[data-dec]'),inc=ec.querySelector('[data-inc]'),cnt=ec.querySelector('[data-count]'),chk=ec.querySelector('input');
+    function sync(){const on=chk.checked;ec.style.opacity=on?'1':'.5';dec.disabled=!on;inc.disabled=!on}
+    chk.addEventListener('change',sync);sync();
+    dec.addEventListener('click',e=>{e.preventDefault();if(!chk.checked)return;let n=parseInt(cnt.textContent)||1;if(n>1)cnt.textContent=n-1});
+    inc.addEventListener('click',e=>{e.preventDefault();if(!chk.checked)return;let n=parseInt(cnt.textContent)||1;if(n<8)cnt.textContent=n+1});
+  });
+
+  /* submit */
+  const form=document.getElementById('replyForm'),succ=document.getElementById('replySuccess');
+  document.getElementById('r-send').addEventListener('click',e=>{
+    e.preventDefault();
+    const name=document.getElementById('r-name').value.trim();
+    if(!name){toast('Pray sign your name');document.getElementById('r-name').focus();return}
+    form.style.display='none';succ.classList.add('show');
+    succ.querySelector('h3').textContent='Thank You, '+name.split(' ')[0]+'.';
+  });
+
+  /* toast */
+  const toastEl=document.getElementById('toast');let toastT;
+  function toast(msg){toastEl.textContent=msg;toastEl.classList.add('show');clearTimeout(toastT);toastT=setTimeout(()=>toastEl.classList.remove('show'),2400)}
+
+  /* carousels — prev/next + drag-to-scroll + index display */
+  document.querySelectorAll('.party-group').forEach(group=>{
+    const track=group.querySelector('[data-carousel]');
+    if(!track)return;
+    const prev=group.querySelector('[data-prev]');
+    const next=group.querySelector('[data-next]');
+    const countEl=group.querySelector('[data-count]');
+    const cards=track.querySelectorAll('.court-card');
+    const total=cards.length;
+
+    function pad(n){return String(n).padStart(2,'0')}
+    function cardStep(){
+      if(cards.length<2)return track.clientWidth;
+      const a=cards[0].getBoundingClientRect(),b=cards[1].getBoundingClientRect();
+      return b.left-a.left;
+    }
+    function updateCount(){
+      const step=cardStep();if(!step)return;
+      const idx=Math.round(track.scrollLeft/step);
+      const cur=Math.min(total,Math.max(1,idx+1));
+      countEl.textContent=pad(cur)+' / '+pad(total);
+      prev.disabled=track.scrollLeft<=4;
+      next.disabled=track.scrollLeft>=track.scrollWidth-track.clientWidth-4;
+    }
+    prev.addEventListener('click',()=>track.scrollBy({left:-cardStep(),behavior:'smooth'}));
+    next.addEventListener('click',()=>track.scrollBy({left:cardStep(),behavior:'smooth'}));
+    track.addEventListener('scroll',updateCount,{passive:true});
+
+    /* drag-to-scroll (desktop) */
+    let isDown=false,startX=0,startScroll=0;
+    track.addEventListener('mousedown',e=>{isDown=true;track.classList.add('dragging');startX=e.pageX;startScroll=track.scrollLeft});
+    window.addEventListener('mouseup',()=>{isDown=false;track.classList.remove('dragging')});
+    track.addEventListener('mouseleave',()=>{isDown=false;track.classList.remove('dragging')});
+    track.addEventListener('mousemove',e=>{if(!isDown)return;e.preventDefault();track.scrollLeft=startScroll-(e.pageX-startX)});
+
+    setTimeout(updateCount,50);
+    window.addEventListener('resize',updateCount);
+  });
+
+  /* ics */
+  function addToCal(title,start,end,location){
+    const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Digiwed//Wedding//EN','BEGIN:VEVENT',
+      'UID:'+Date.now()+'@digiwed','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z',
+      'DTSTART:'+start,'DTEND:'+end,'SUMMARY:'+title.replace(/&amp;/g,'&'),'LOCATION:'+location,
+      'END:VEVENT','END:VCALENDAR'].join('\r\n');
+    const b=new Blob([ics],{type:'text/calendar'}),u=URL.createObjectURL(b),a=document.createElement('a');
+    a.href=u;a.download=title.replace(/[^a-z0-9]+/gi,'-')+'.ics';
+    document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);
+    toast('Added to calendar');
+  }
+</script>
+</body>
+</html>
